@@ -1,4 +1,4 @@
-# Shripati Console — personal hub site
+# Smurfs' Lab — personal hub site
 
 Next.js 14 (App Router) + TypeScript + Tailwind. 1 overview page, 4
 topic channels, 1 about/contact page. Structured so each channel can
@@ -15,6 +15,18 @@ it just reads `lib/content.ts`.
 | `/ml-studies`  | Placeholder → notebooks/write-ups                                | 3 |
 | `/ai-agents`   | Placeholder → agent experiments/logs                             | 4 |
 | `/about`       | About + contact form                                              | 1 |
+
+## Branding
+
+- Logo: `public/brand/logo.png`, used in the nav (`components/Nav.tsx`).
+  Swap that file (keep the same filename) to update the logo anywhere
+  on the site.
+- Theme: warm cream background with dark warm-brown text (previously
+  a dark theme) — colors live in `tailwind.config.ts` under
+  `colors.console.*`.
+- Nav tabs show which page you're on (a filled background box) and
+  are visibly separated from each other; on narrow screens they
+  collapse into a "MENU" dropdown.
 
 ## How "overview shows the latest from each page" works
 

@@ -1,6 +1,6 @@
 import ContactForm from './ContactForm';
 
-export const metadata = { title: 'About / Contact — Shripati Console' };
+export const metadata = { title: "About / Contact — Smurfs' Lab" };
 
 export default function AboutPage() {
   return (

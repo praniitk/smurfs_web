@@ -1,4 +1,4 @@
-export const metadata = { title: 'ML Studies — Shripati Console' };
+export const metadata = { title: "ML Studies — Smurfs' Lab" };
 
 export default function MLStudiesPage() {
   return (

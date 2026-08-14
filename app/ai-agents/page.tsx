@@ -1,4 +1,4 @@
-export const metadata = { title: 'AI Agent Study — Shripati Console' };
+export const metadata = { title: "AI Agent Study — Smurfs' Lab" };
 
 export default function AIAgentsPage() {
   return (

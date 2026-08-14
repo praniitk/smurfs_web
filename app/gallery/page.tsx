@@ -1,7 +1,7 @@
 import { fetchGalleryPhotos } from '@/lib/gallery';
 import GalleryClient from './GalleryClient';
 
-export const metadata = { title: 'Gallery — Shripati Console' };
+export const metadata = { title: "Gallery — Smurfs' Lab" };
 export const revalidate = 60; // re-check the bucket at most once a minute
 
 export default async function GalleryPage() {

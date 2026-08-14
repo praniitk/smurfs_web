@@ -6,14 +6,14 @@ const config: Config = {
     extend: {
       colors: {
         console: {
-          bg: '#0B0D0E',
-          surface: '#14171A',
-          surface2: '#1B1F22',
-          hairline: '#2A2E31',
-          text: '#E7E4DC',
-          dim: '#8B9096',
-          amber: '#F2B705',
-          green: '#3DDC97'
+          bg: '#FAF5EA',
+          surface: '#F3EBD9',
+          surface2: '#EADFC4',
+          hairline: '#DCCFA9',
+          text: '#2B2620',
+          dim: '#7A6F5C',
+          amber: '#C7811A',
+          green: '#2F8F63'
         }
       },
       fontFamily: {

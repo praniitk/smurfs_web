@@ -25,7 +25,7 @@ const plexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Shripati — Console',
+  title: "Smurfs' Lab",
   description:
     'Personal hub: store gallery, stocks, ML studies, and AI agent research.'
 };

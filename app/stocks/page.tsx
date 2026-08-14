@@ -1,4 +1,4 @@
-export const metadata = { title: 'Stocks — Shripati Console' };
+export const metadata = { title: "Stocks — Smurfs' Lab" };
 
 export default function StocksPage() {
   return (

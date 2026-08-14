@@ -69,12 +69,12 @@ export default function GalleryClient({ photos }: { photos: GalleryPhoto[] }) {
           role="dialog"
           aria-modal="true"
           aria-label={openPhoto.alt}
-          className="fixed inset-0 z-[60] bg-console-bg/96 flex items-center justify-center p-4 sm:p-10"
+          className="fixed inset-0 z-[60] bg-black/92 flex items-center justify-center p-4 sm:p-10"
           onClick={() => setOpenId(null)}
         >
           <button
             onClick={() => setOpenId(null)}
-            className="absolute top-5 right-5 font-mono text-[11px] text-console-dim hover:text-console-text"
+            className="absolute top-5 right-5 font-mono text-[11px] text-white/70 hover:text-white"
           >
             CLOSE ✕
           </button>
